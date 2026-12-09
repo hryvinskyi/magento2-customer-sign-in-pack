@@ -1,6 +1,6 @@
 {
     "name": "hryvinskyi/magento2-customer-sign-in-pack",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "Customer sign-in methods for Magento 2: sign in with a passkey or an e-mailed code or link, and protect the password sign-in with a second step from an authenticator app or a text message, with recovery codes, the Sign-in & Security page of the customer account and the admin tab that removes a customer's methods.",
     "type": "metapackage",
     "require": {
@@ -22,6 +22,10 @@
         "hryvinskyi/magento2-customer-sign-in-passkey": "1.0.*",
         "hryvinskyi/magento2-customer-sign-in-totp": "1.0.*",
         "hryvinskyi/magento2-customer-sign-in-sms": "1.0.*"
+    },
+    "suggest": {
+        "hryvinskyi/magento2-customer-sign-in-gdpr": "Adds a customer's sign-in methods to the data-subject requests of hryvinskyi/magento2-gdpr",
+        "hryvinskyi/magento2-customer-sign-in-privacy-consent": "Keeps the consents page of hryvinskyi/magento2-privacy-consent-frontend open for a customer who owes a second step"
     },
     "authors": [
         {
